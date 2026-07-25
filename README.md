@@ -23,8 +23,16 @@ Backend Software Engineer with 4+ years of commercial experience designing and b
 
 ## Current Focus
 
-- Go
 - AWS
+- CI/CD
+- Infra
+- Go
+
+## Boot.Dev Profile
+
+<p align="left">
+  <img src="https://api.boot.dev/v1/users/public/00e4cf6e-4087-4977-8d4d-5ce1fd56b42b/thumbnail" >
+</p>
 
 ## Connect with me
 
